@@ -1,0 +1,10 @@
+name: ara5915
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Field Pests & Diseases Planner — Pest monitoring calendar (ARA 5915, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5915:
+    main: src/main.cr
